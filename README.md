@@ -1,16 +1,27 @@
-# Welcome arrival 🍻
-I'm a full-stack web developer and java software engineer based in Shenzhen, China 🇨🇳
+# Hi, I'm lyrieek 🍻
 
-[![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=lyrieek&hide=javascript,html,css)](https://github.com/anuraghazra/github-readme-stats)
-![Anurag's GitHub stats](https://github-readme-stats.vercel.app/api?username=lyrieek&count_private=true&show_icons=true&theme=tokyonight)
+Full-stack web developer and Java software engineer based in Shenzhen, China 🇨🇳
 
-As a open source contributor, I actively maintain the following projects, and usually I publish to the corresponding central repository,package manager or extension center
+## Open Source Projects
 
-| Project | Type | Description |
-| --- | --- | :--- |
-| [entity-generator](https://github.com/lyrieek/entity-generator) | Entity Generator | Gradle Plugin: Generate an entity for MyBatis or Hibernate |
-| [lyrieek-git](https://github.com/lyrieek/lyrieek-git) | Workflow Tool | Powerful visualization site for Git |
-| [SSH-Plugin](https://github.com/lyrieek/SSH-Plugin) | IDE Plug-in | Connect to the ssh server remotely on the Intellij-IDEA |
+I actively maintain several open-source projects, regularly published to their respective package registries, central repositories, or plugin marketplaces.
+
+| Project | Category | Description |
+| :--- | :--- | :--- |
+| [entity-generator](https://github.com/lyrieek/entity-generator) | Gradle Plugin | Generates entity classes for MyBatis and Hibernate |
+| [lyrieek-git](https://github.com/lyrieek/lyrieek-git) | Workflow Tool | A web-based visualization tool for Git |
+| [Fonthelm](https://github.com/lyrieek/Fonthelm) | Font Editor | Manage and operate fonts |
+| [capital-ship-web](https://github.com/lyrieek/capital-ship-web) | Game | RTS game of naval warfare |
+
+## Get in Touch
+
+Feel free to reach out via email if you have any questions or would like to connect.
+
+---
+
+<img src="https://badgen.net/github/license/lyrieek/lyrieek" alt="License" />
+
+Have a great day! — *lyrieek*
 
 <!--
 I have founded the following organizations, you are welcome to join
@@ -22,11 +33,3 @@ I have founded the following organizations, you are welcome to join
 | [V-ACDM](https://github.com/V-ACDM) | Virtual A-CDM(Airport Collaborative Decision Making) system |
 | [LCL](https://github.com/lyrieek-client-lib) | Some of my own front-end components |
 -->
-
-If you have any questions about me, please send email to me, looking forward to communicating with you
-
-<img src="https://badgen.net/github/license/lyrieek/lyrieek" />
-
-Wish you happy.
-
-lyrieek 
